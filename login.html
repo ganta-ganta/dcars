@@ -159,7 +159,7 @@
       if (user.email === 'admin@gopandacars.in') {
         window.location.href = 'admin.html';
       } else {
-        window.location.href = 'index.html';
+        window.location.href = 'profile.html';
       }
       
     } catch (error) {
@@ -183,6 +183,8 @@
       'auth/user-disabled': 'This account has been disabled',
       'auth/user-not-found': 'No account found with this email',
       'auth/wrong-password': 'Incorrect password',
+      'auth/invalid-credential': 'Incorrect email or password',
+      'auth/invalid-login-credentials': 'Incorrect email or password',
       'auth/too-many-requests': 'Too many attempts. Please try again later',
       'auth/network-request-failed': 'Network error. Please check your connection'
     };
@@ -197,7 +199,7 @@
       if (user.email === 'admin@gopandacars.in') {
         window.location.href = 'admin.html';
       } else {
-        window.location.href = 'index.html';
+        window.location.href = 'profile.html';
       }
     }
   });

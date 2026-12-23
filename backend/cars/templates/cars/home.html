@@ -1,0 +1,1 @@
+{% extends 'cars/base.html' %}{% block c %}<h1>Book your car</h1>{% for car in cars %}<div class='card'><h3>{{car.name}}</h3><p>{{car.type}}</p><b>₹{{car.price_per_day}}/day</b><p><a href='{% url "book" car.pk %}'>Book now</a></p></div>{% empty %}<p>No cars yet — add cars in Admin.</p>{% endfor %}{% endblock %}

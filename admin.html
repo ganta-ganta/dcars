@@ -788,7 +788,7 @@
           snapshot.docChanges().forEach(change => {
             if (change.type === 'added') {
               const booking = change.doc.data();
-              const bookingTime = booking.createdAt.toDate();
+              const bookingTime = booking.createdAt && booking.createdAt.toDate ? booking.createdAt.toDate() : new Date();
               
               // Check if this is a new booking since last check
               if (!lastBookingTimestamp || bookingTime > lastBookingTimestamp) {

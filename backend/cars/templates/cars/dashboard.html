@@ -1,0 +1,1 @@
+{% extends 'cars/base.html' %}{% block c %}<h1>Customer Dashboard</h1>{% for b in bookings %}<div class='card'><b>#{{b.pk}} {{b.car.name}}</b> {{b.pickup_date}} → {{b.return_date}} · ₹{{b.amount}} · {{b.status}}{% if b.status == 'Pending' %} <a href='{% url "cancel" b.pk %}'>Cancel</a>{% endif %}</div>{% empty %}<p>No bookings yet.</p>{% endfor %}{% endblock %}
